@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact — Blue Hour Records</title>
+  <meta name="description" content="Order records, submit demos, or visit the Blue Hour studio in Copenhagen." />
+  <link rel="canonical" href="https://temidayoxyz.github.io/blue-hour/contact.html" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;0,6..96,600;1,6..96,400&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <header class="site-header" id="siteHeader"></header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <p class="kicker">Contact</p>
+        <h1>Records, demos, sessions</h1>
+        <p class="lede">Orders by email, demos by mail, sessions by the door. We read everything and reply within two working days.</p>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:0">
+      <div class="container">
+        <div class="contact-grid">
+          <div class="contact-info rv">
+            <dl>
+              <div class="row">
+                <dt>Studio</dt>
+                <dd>Studiestræde 31<br />1455 København K<br />Denmark</dd>
+              </div>
+              <div class="row">
+                <dt>Email</dt>
+                <dd><a href="mailto:kontakt@bluehour.dk">kontakt@bluehour.dk</a></dd>
+              </div>
+              <div class="row">
+                <dt>Orders</dt>
+                <dd><a href="mailto:plader@bluehour.dk">plader@bluehour.dk</a></dd>
+              </div>
+              <div class="row">
+                <dt>Demos</dt>
+                <dd>Vinyl or USB, marked "demo"<br />to the studio address</dd>
+              </div>
+              <div class="row">
+                <dt>Sessions</dt>
+                <dd>Every third Thursday, 20:00</dd>
+              </div>
+            </dl>
+          </div>
+
+          <form class="contact-form rv" id="contactForm" aria-label="Contact form">
+            <div>
+              <label for="cf-name">Name</label>
+              <input id="cf-name" type="text" required autocomplete="name" />
+            </div>
+            <div>
+              <label for="cf-email">Email</label>
+              <input id="cf-email" type="email" required autocomplete="email" />
+            </div>
+            <div>
+              <label for="cf-type">Topic</label>
+              <select id="cf-type">
+                <option value="order">Order</option>
+                <option value="demo">Demo submission</option>
+                <option value="session">Session</option>
+                <option value="other">Other</option>
+              </select>
+            </div>
+            <div>
+              <label for="cf-message">Message</label>
+              <textarea id="cf-message" placeholder="What can we help with?" required></textarea>
+            </div>
+            <button type="submit" class="btn btn-solid" style="justify-self:start">Send message</button>
+            <p class="form-note">We reply within two working days.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="siteFooter"></footer>
+  <script type="module" src="/src/pages/contact.js"></script>
+</body>
+</html>
