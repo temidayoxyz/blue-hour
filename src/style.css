@@ -433,7 +433,7 @@ ul { list-style: none; }
   font-size: 0.75rem;
   font-weight: 700;
   letter-spacing: 0.14em;
-  color: #5F7193;
+  color: #7D8CA7;
 }
 
 .release-facts dd {
@@ -511,7 +511,7 @@ ul { list-style: none; }
 
 .album-meta {
   font-size: 0.78rem;
-  color: #5F7193;
+  color: #7D8CA7;
 }
 
 /* ── Sound ── */
@@ -711,7 +711,7 @@ ul { list-style: none; }
   border-color: var(--amber);
 }
 
-.newsletter-form input::placeholder { color: #5F7193; }
+.newsletter-form input::placeholder { color: #7D8CA7; }
 
 .newsletter-form .btn { padding: 0.9rem 1.7rem; }
 
@@ -724,7 +724,7 @@ ul { list-style: none; }
 .form-note {
   margin-top: 1rem;
   font-size: 0.78rem;
-  color: #5F7193;
+  color: #7D8CA7;
 }
 
 /* ── Footer ── */
@@ -756,7 +756,7 @@ ul { list-style: none; }
 
 .footer-desc {
   font-size: 0.85rem;
-  color: #5F7193;
+  color: #7D8CA7;
   line-height: 1.6;
   margin: 0.8rem 0 0;
   max-width: 30ch;
@@ -766,7 +766,7 @@ ul { list-style: none; }
   font-size: 0.75rem;
   font-weight: 700;
   letter-spacing: 0.16em;
-  color: #5F7193;
+  color: #7D8CA7;
   margin-bottom: 1.1rem;
 }
 
@@ -803,7 +803,7 @@ ul { list-style: none; }
 
 .footer-copy {
   font-size: 0.75rem;
-  color: #3E4C6B;
+  color: #747E94;
 }
 
 .gh-link {
@@ -811,7 +811,7 @@ ul { list-style: none; }
   align-items: center;
   gap: 0.4rem;
   font-size: 0.75rem;
-  color: #5F7193;
+  color: #7D8CA7;
   transition: color 0.2s;
 }
 
@@ -909,7 +909,7 @@ ul { list-style: none; }
   white-space: nowrap;
 }
 
-.release-status--muted { color: #5F7193; }
+.release-status--muted { color: #7D8CA7; }
 
 @media (max-width: 720px) {
   .release-row { grid-template-columns: 70px 1fr; gap: 1rem; }
@@ -975,7 +975,7 @@ ul { list-style: none; }
   font-size: 0.75rem;
   font-weight: 700;
   letter-spacing: 0.14em;
-  color: #5F7193;
+  color: #7D8CA7;
 }
 
 .contact-info dd {
@@ -998,7 +998,7 @@ ul { list-style: none; }
   font-size: 0.75rem;
   font-weight: 700;
   letter-spacing: 0.14em;
-  color: #5F7193;
+  color: #7D8CA7;
   margin-bottom: 0.45rem;
 }
 
@@ -1023,4 +1023,7 @@ ul { list-style: none; }
 
 .contact-form textarea { min-height: 130px; resize: vertical; }
 
-.form-note { font-size: 0.78rem; color: #5F7193; }
+.form-note { font-size: 0.78rem; color: #7D8CA7; }
+
+.contact-form input::placeholder,
+.contact-form textarea::placeholder { color: #7D8CA7; }
