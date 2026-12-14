@@ -93,7 +93,7 @@ export function renderFooter() {
       </div>
     </div>
     <div class="footer-bottom">
-      <span class="footer-copy">© 2026 Blue Hour Records ApS · København</span>
+      <span class="footer-copy">© 2026 Blue Hour Records ApS, København</span>
       <a class="gh-link" href="https://github.com/temidayoxyz/blue-hour" target="_blank" rel="noopener noreferrer" aria-label="Blue Hour Records on GitHub">
         ${GH_ICON} temidayoxyz/blue-hour
       </a>
