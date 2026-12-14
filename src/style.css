@@ -1027,3 +1027,126 @@ ul { list-style: none; }
 
 .contact-form input::placeholder,
 .contact-form textarea::placeholder { color: #7D8CA7; }
+
+/* ── Homepage hero redesign (body.home only; interior pages unchanged) ──
+   Vinyl-first on flat night ground: sleeve photo left, headline
+   right-aligned, a row of release sleeves along the bottom. */
+
+body.home .hero {
+  background: var(--night);
+  display: grid;
+  grid-template-columns: minmax(300px, 42%) 1fr;
+  grid-template-areas: "media copy" "sleeves sleeves";
+  align-items: stretch;
+  min-height: 0;
+  padding-top: 66px;
+}
+
+body.home .hero::after { display: none; }
+
+body.home .hero-media {
+  position: relative;
+  inset: auto;
+  z-index: auto;
+  grid-area: media;
+  margin: clamp(2rem, 4vw, 3.5rem) 0 clamp(1.5rem, 3vw, 2.5rem) var(--pad);
+  aspect-ratio: 4 / 5;
+  overflow: hidden;
+}
+
+body.home .hero-media img { filter: saturate(0.95); }
+
+body.home .hero-copy {
+  grid-area: copy;
+  width: auto;
+  max-width: none;
+  margin: 0;
+  padding: clamp(2.5rem, 5vw, 4.5rem) var(--pad) clamp(1.5rem, 3vw, 2.5rem) clamp(1.5rem, 3vw, 3rem);
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  justify-content: center;
+  text-align: right;
+  padding-bottom: clamp(1.5rem, 3vw, 2.5rem);
+}
+
+body.home .hero-copy h1 {
+  text-align: right;
+  margin-left: auto;
+}
+
+body.home .hero-copy .lede {
+  text-align: right;
+  margin-left: auto;
+}
+
+body.home .hero-actions { justify-content: flex-end; }
+
+body.home .hero-sleeves {
+  grid-area: sleeves;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1rem;
+  width: 100%;
+  max-width: var(--max);
+  margin: 0 auto;
+  padding: 0 var(--pad) clamp(2rem, 4vw, 3rem);
+}
+
+body.home .hero-sleeve {
+  display: block;
+  min-width: 0;
+  background: var(--night-panel);
+  border: 1px solid var(--rule-dark);
+  overflow: hidden;
+}
+
+body.home .hero-sleeve img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1;
+  object-fit: cover;
+  transition: transform 300ms var(--ease);
+}
+
+body.home .hero-sleeve:hover img { transform: scale(1.04); }
+
+body.home .hero-sleeve span {
+  display: block;
+  padding: 0.65rem 0.8rem;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--cream);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+@media (max-width: 860px) {
+  body.home .hero {
+    grid-template-columns: 1fr;
+    grid-template-areas: "copy" "media" "sleeves";
+  }
+
+  body.home .hero-copy {
+    padding: clamp(2rem, 6vw, 3rem) var(--pad) 0;
+  }
+
+  body.home .hero-media {
+    margin: 1.5rem var(--pad) 0;
+    aspect-ratio: 16 / 10;
+  }
+
+  body.home .hero-sleeves {
+    grid-template-columns: 1fr 1fr;
+    padding-top: 1rem;
+  }
+
+  body.home .hero-sleeve span {
+    white-space: normal;
+    letter-spacing: 0.06em;
+    line-height: 1.35;
+  }
+}
